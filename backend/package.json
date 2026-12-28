@@ -1,7 +1,7 @@
 {
   "name": "projeto-18-oficina-backend",
   "version": "1.0.0",
-  "description": "Oficina — clientes, produtos e cálculo de margem.",
+  "description": "Oficina — API Express para clientes, veículos, ordens de serviço e peças.",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
